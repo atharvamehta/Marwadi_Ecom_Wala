@@ -4,6 +4,15 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <script>
+    (function () {
+      var isBot = /bot|googlebot|crawler|spider|robot|crawling|gptbot|chatgpt|perplexity|claude|bingpreview/i.test(navigator.userAgent);
+      if (!isBot && !sessionStorage.getItem('mew_intro_seen')) {
+        sessionStorage.setItem('mew_intro_seen', 'true');
+        window.location.replace('index.html');
+      }
+    })();
+  </script>
     <title>Marwadi Ecom Wala | Build. Grow. Scale.</title>
     <meta name="description"
         content="Marketplace onboarding, listing, advertising and account management for Amazon, Flipkart and Meesho, plus Amazon and Shopify dropshipping setup.">
@@ -3851,8 +3860,9 @@
         }
     </style>
 
-    <link rel="icon" type="image/png" href="images/favicon.png">
-    <link rel="apple-touch-icon" href="images/favicon.png">
+        <link rel="icon" type="image/png" sizes="96x96" href="https://marwadiecomwala.in/images/favicon.png">
+    <link rel="shortcut icon" href="https://marwadiecomwala.in/images/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://marwadiecomwala.in/images/favicon.png">
     <meta name="robots" content="index, follow">
     <meta name="description" content="Marwadi Ecom Wala helps businesses launch, manage, and scale on Amazon, Flipkart, Meesho, and Shopify with marketplace onboarding, dropshipping, and web development services.">
     <link rel="canonical" href="https://marwadiecomwala.in/main.html">
@@ -3864,14 +3874,15 @@
     <meta property="og:image" content="https://marwadiecomwala.in/images/favicon.png">
     <meta name="twitter:card" content="summary">
 
-    <script type="application/ld+json">
+
+       <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
       "name": "Marwadi Ecom Wala",
-      "url": "https://marwadiecomwala.in/main.html",
+      "url": "https://marwadiecomwala.in",
       "logo": "https://marwadiecomwala.in",
-      "image": "https://marwadiecomwala.in/images/favicon.png",
+      "image": "https://marwadiecomwala.in",
       "description": "Ecommerce marketplace onboarding, product listing optimization, account management, advertising, dropshipping setup, and web development services for Amazon, Flipkart, Meesho, and Shopify.",
       "telephone": "+91-9039975079",
       "email": "support@marwadiecomwala.in",
@@ -3883,12 +3894,12 @@
       },
       "areaServed": "IN",
       "sameAs": [
-        "https://www.instagram.com/marwadi_ecom_official?avpt=anplNHpleHdjZ2ow"
+        "https://www.instagram.com/marwadi_ecom_official"
       ]
     }
     </script>
-
 </head>
+
 
 <body>
     <header id="top">
